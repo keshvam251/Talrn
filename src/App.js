@@ -1,23 +1,40 @@
-import logo from './logo.svg';
+
+import { createBrowserRouter } from 'react-router-dom';
 import './App.css';
+import ClientShowcase from './components/ClientShowcase';
+import Experince from './components/Experience';
+import Footer from './components/footer/Footer';
+
+import Navbar from './components/Header/page';
+import HeroSection from './components/Home/Herosection';
+import Home from './components/Home/page';
+import News from './components/News';
+import OutSoucring from './components/OutSoucring';
+
 
 function App() {
+   
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+   
+
+
+
+    <div className='text-center justify-center'>
+      <Navbar/>
+      <Home/>
+      <div className='overflow-hidden'>
+      <HeroSection/>
+
+      </div>
+      <ClientShowcase/> 
+      <div className='overflow-hidden'>
+
+      <Experince/>
+      <News/>
+      <OutSoucring/>
+      <Footer/>
+      
+      </div>
     </div>
   );
 }

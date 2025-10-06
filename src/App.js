@@ -5,11 +5,13 @@ import Home from "./components/Home/page";
 import ClientShowcase from "./components/ClientShowcase";
 import Experience from "./components/Experience";
 import News from "./components/News";
-
+import Why from "./components/Why";
 import Footer from "./components/footer/Footer";
 import "./App.css";
 import HeroSection from "./components/Home/Herosection";
 import OutSourcing from "./components/OutSoucring";
+
+import Register from "./Join";
 
 function App() {
   return (
@@ -40,11 +42,9 @@ function App() {
               }
             />
 
-            {/* <Route path="/why" element={<Why />} />
-            <Route path="/developers" element={<RotatingCardCarousel />} />
-            <Route path="/clients" element={<ClientShowcase />} />
-            <Route path="/pricing" element={<Experience />} />
-            <Route path="/news" element={<News />} /> */}
+            <Route path="/why" element={<Why />} />
+            <Route path="/Join" element={<Register/>} />
+            
           </Routes>
         </main>
 

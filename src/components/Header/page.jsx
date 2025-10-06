@@ -28,7 +28,7 @@ export default function Header() {
     { name: 'Why', href: '/why' },
     { name: 'Industries', href: '/', hasDropdown: true },
     { name: 'Find iOS Dev', href: '/' },
-    { name: 'Apply as Vendor', href: '/' },
+    { name: 'Join', href: '/join' },
   ];
 
   return (

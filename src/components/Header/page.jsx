@@ -26,7 +26,7 @@ export default function Header() {
 
   const navLinks = [
     { name: 'Why', href: '/why' },
-    { name: 'Industries', href: '/', hasDropdown: true },
+    { name: 'Industries', href: '/industries', hasDropdown: true },
     { name: 'Find iOS Dev', href: '/' },
     { name: 'Join', href: '/join' },
   ];
